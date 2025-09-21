@@ -1,0 +1,53 @@
+# Data files
+data/
+*.wav
+*.mp3
+*.pdf
+
+# Python virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# Environment variables
+.env
+.env.*
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# ML specific
+*.h5
+*.pkl
+*.model
+checkpoint/
+logs/
+wandb/
+*.ckpt
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
